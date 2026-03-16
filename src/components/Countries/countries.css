@@ -1,0 +1,11 @@
+.countries{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 95%;
+  margin: 0 auto;
+}
+.visited-flags img{
+  width: 100px;
+  margin-right: 10px;
+}
